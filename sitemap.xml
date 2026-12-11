@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cs2nfa.store/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cs2nfa.store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cs2nfa.store/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cs2nfa.store/en/" />
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cs2nfa.store/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://cs2nfa.store/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cs2nfa.store/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cs2nfa.store/en/" />
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>

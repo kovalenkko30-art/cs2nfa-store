@@ -8,19 +8,28 @@
   <meta name="keywords" content="CS2NFA, CS2NFA Store, купить CS2 NFA, аккаунты CS2 Prime NFA, CS2 Prime полный доступ, купить аккаунт Steam CS2, CS2 без прайма, купить аккаунт Rust Steam, конфиги CS2 CFG, автовыдача Steam" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://cs2nfa.store/" />
+  <link rel="alternate" hreflang="ru" href="https://cs2nfa.store/" />
+  <link rel="alternate" hreflang="en" href="https://cs2nfa.store/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://cs2nfa.store/en/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="theme-color" content="#111019" />
 
   <!-- Open Graph / Telegram / Discord -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:url" content="https://cs2nfa.store/" />
   <meta property="og:site_name" content="CS2NFA Store" />
   <meta property="og:title" content="CS2NFA Store — Аккаунты CS2 Prime NFA, Полный доступ, Rust и CFG" />
   <meta property="og:description" content="Проверенные CS2 Prime NFA и Steam-аккаунты с полным доступом, Rust и приватные конфиги CS2 CFG. Автовыдача сразу после оплаты 24/7." />
+  <meta property="og:image" content="https://cs2nfa.store/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="CS2NFA Store — Аккаунты CS2 Prime NFA, Полный доступ, Rust и CFG" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CS2NFA Store — Аккаунты CS2 Prime NFA и Steam" />
   <meta name="twitter:description" content="Каталог CS2 Prime NFA, CS2 Prime полный доступ, Non-Prime, Rust и CS2 CFG с мгновенной выдачей 24/7." />
+  <meta name="twitter:image" content="https://cs2nfa.store/og-image.png" />
 
   <!-- Fonts: Unbounded (display), Golos Text (body), JetBrains Mono (specs) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,6 +55,7 @@
         "name": "CS2NFA Store",
         "url": "https://cs2nfa.store/",
         "description": "Цифровая витрина игровых аккаунтов CS2 Prime NFA, Steam-аккаунтов с полным доступом, Rust и конфигураций CS2 CFG с автоматической выдачей 24/7.",
+        "image": "https://cs2nfa.store/og-image.png",
         "priceRange": "₽"
       },
       {
@@ -916,6 +926,63 @@
         animation-duration: 0.01ms !important;
       }
     }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      padding: 3px;
+      gap: 2px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    .lang-switch a,
+    .lang-switch span {
+      padding: 5px 9px;
+      border-radius: var(--radius-pill);
+      line-height: 1;
+      transition: color 0.18s var(--ease-out), background-color 0.18s var(--ease-out);
+    }
+
+    .lang-switch a {
+      color: var(--ink-muted);
+    }
+
+    .lang-switch a:hover,
+    .lang-switch a:focus-visible {
+      color: var(--ink);
+      background: var(--bg-elevated-hover);
+    }
+
+    .lang-switch .lang-active {
+      background: var(--accent-soft);
+      color: oklch(0.88 0.11 280);
+    }
+
+    @media (max-width: 520px) {
+      .brand-tag {
+        display: none;
+      }
+      .header-inner {
+        gap: 10px;
+      }
+      .header-actions .btn-sm {
+        padding: 9px 12px;
+        font-size: 0.8rem;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -939,10 +1006,16 @@
         <a href="#faq">Частые вопросы</a>
       </nav>
 
-      <a class="btn btn-primary btn-sm" href="https://hackershop.online/" rel="noopener">
-        Перейти к покупкам
-        <span class="btn-arrow" aria-hidden="true">→</span>
-      </a>
+      <div class="header-actions">
+        <div class="lang-switch" aria-label="Выбор языка">
+          <span class="lang-active" aria-current="page">RU</span>
+          <a href="/en/" hreflang="en" lang="en">EN</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://hackershop.online/" rel="noopener">
+          Перейти к покупкам
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -1347,6 +1420,7 @@
         <a href="https://hackershop.online/game/cs2nonprime" rel="noopener">CS2 Без прайма</a>
         <a href="https://hackershop.online/game/rust" rel="noopener">Rust</a>
         <a href="https://hackershop.online/game/cs2cfg" rel="noopener">CS2 CFG</a>
+        <a href="/en/" hreflang="en" lang="en">English</a>
       </div>
     </div>
   </footer>

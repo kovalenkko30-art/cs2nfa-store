@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Страница не найдена — CS2NFA Store</title>
+  <title>404 — Page Not Found | CS2NFA Store</title>
   <meta name="robots" content="noindex, follow" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>
@@ -28,7 +28,7 @@
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
     .box {
-      max-width: 480px;
+      max-width: 500px;
       width: 100%;
       background: var(--bg-elevated);
       border: 1px solid var(--border);
@@ -36,18 +36,18 @@
       padding: 32px;
       text-align: center;
     }
-    h1 { margin: 0 0 10px; font-size: 1.6rem; }
+    h1 { margin: 0 0 10px; font-size: 1.55rem; }
     p { margin: 0 0 24px; color: var(--ink-secondary); line-height: 1.55; }
     .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
     a {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 20px;
+      padding: 12px 18px;
       border-radius: 999px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
     .primary { background: var(--accent); color: #fff; }
     .primary:hover { background: var(--accent-hover); }
@@ -56,12 +56,21 @@
 </head>
 <body>
   <main class="box">
-    <h1>404 — Страница не найдена</h1>
-    <p>Такой страницы на CS2NFA Store нет. Вернитесь на главную витрину или перейдите сразу в каталог товаров.</p>
+    <h1 id="t">404 — Страница не найдена</h1>
+    <p id="d">Такой страницы на CS2NFA Store нет. Вернитесь на главную витрину или перейдите сразу в каталог товаров.</p>
     <div class="actions">
-      <a class="primary" href="https://hackershop.online/" rel="noopener">Открыть каталог</a>
-      <a class="secondary" href="/">На главную</a>
+      <a id="cta" class="primary" href="https://hackershop.online/" rel="noopener">Открыть каталог</a>
+      <a class="secondary" href="/">Русская версия (RU)</a>
+      <a class="secondary" href="/en/">English (EN)</a>
     </div>
   </main>
+  <script>
+    if (location.pathname.indexOf('/en') === 0) {
+      document.documentElement.lang = 'en';
+      document.getElementById('t').textContent = '404 — Page Not Found';
+      document.getElementById('d').textContent = 'This page does not exist on CS2NFA Store. Return to the storefront or jump straight to the catalog.';
+      document.getElementById('cta').textContent = 'Open Store Catalog';
+    }
+  </script>
 </body>
 </html>
